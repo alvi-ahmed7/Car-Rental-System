@@ -1,0 +1,6 @@
+CUS1,ahmed,alvi12787@gmail.com
+CUS2,ahmed,alvi12787@gmail.com
+CUS3,Alvi,alvi@gmail.com
+CUS4,Alvi,alvi@gmail.com
+CUS5,Alvi,alvi@gmail.com
+CUS6,Alvi,alvi@gmail.com

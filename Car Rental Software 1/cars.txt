@@ -1,0 +1,5 @@
+C001,Toyota,Camry,60.0,true
+C002,Honda,Accord,70.0,true
+C003,Toyota,Mark,150.0,false
+C004,Toyota,Supra,300.0,true
+C005,Nissan,GTR,310.0,true
